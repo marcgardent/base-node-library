@@ -7,20 +7,22 @@
       "schema_version": "1.0.0",
       "id": "base_node",
       "name": "Base Node",
-      "tagline": "Nodes as Text (.bn) \u2014 Read and write node trees as functions",
-      "version": "0.13.1",
+      "tagline": "Nodes as text (.bn): read and write node trees as functions",
+      "version": "1.1.0",
       "type": "add-on",
       "maintainer": "Marc Gardent",
       "license": [
         "SPDX:GPL-3.0-or-later"
       ],
-      "blender_version_min": "5.2.0",
-      "website": "https://basenode.ludopant.com/",
+      "blender_version_min": "4.5.0",
+      "website": "https://blender.basenode.ludopant.com/",
       "copyright": [
-        "2026 Marc Gardent"
+        "2026 Marc Gardent",
+        "2024 Leonardo Pike-Excell (Node Arrange)"
       ],
       "permissions": {
-        "files": "Import .bn files and the modules they use from disk"
+        "files": "Import .bn files and the modules they use from disk",
+        "clipboard": "Copy node trees as .bn text and paste .bn text as nodes"
       },
       "tags": [
         "Node",
@@ -30,9 +32,30 @@
         "Text Editor",
         "Import-Export"
       ],
-      "archive_url": "https://basenode.ludopant.com/extensions/base_node-0.13.1.zip",
-      "archive_size": 241113,
-      "archive_hash": "sha256:23cf06658e654d15eef63bea1769fbcad0c8248a43f9ad89c658ac2ec4f7c7a5"
+      "archive_url": "https://blender.basenode.ludopant.com/extensions/base_node-1.1.0.zip",
+      "archive_size": 326135,
+      "archive_hash": "sha256:64cba58a0d00b1b665a929ae1d16251bfccdcf8810b2df1d40e399f2fc637ce0"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "base_node_stdlib",
+      "name": "Base Node Standard Library",
+      "tagline": "The node groups of Base Node's standard library, as assets",
+      "version": "1.1.0",
+      "type": "asset-library",
+      "maintainer": "Marc Gardent",
+      "license": [
+        "SPDX:MIT",
+        "SPDX:Apache-2.0"
+      ],
+      "blender_version_min": "5.3.0",
+      "website": "https://blender.basenode.ludopant.com/",
+      "copyright": [
+        "2026 Marc Gardent"
+      ],
+      "archive_url": "https://blender.basenode.ludopant.com/extensions/base_node_stdlib-1.1.0.zip",
+      "archive_size": 605,
+      "archive_hash": "sha256:7a03ff472b329b1e2e42d9a4c4d760a5b3f2ac46489a8c3d2effacd7e4300268"
     }
   ]
 }
